@@ -1,9 +1,9 @@
 ## 3.1 Description
-The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events, suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
+The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
 
 | Header | `#include "includes/console.h"` |
 | --- | --- |
-| cmake | includes/console.h <br/> src/console.h |
+| cmake | includes/console.h<br/> includes/definitions.h <br/> includes/types.h <br/> src/console.h |
 
 
 ### 3.1.1 List of all members
