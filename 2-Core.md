@@ -1,17 +1,19 @@
-### Table of contents
-
 ## 2.1 Introduction
 The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events, suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
-
+<br/><br/>
 ## 2.2 Window management
 
-### 2.2.3 Window title
+### 2.2.1 Window title
+
 To change the window title (which appears at the bar in the top side of the window) use:
 ```c++
 void set_window_title(const char *title);
 ```
- &nbsp; **Parameters**<br />
- &nbsp; &nbsp; [`const char*`] &nbsp; &nbsp; &nbsp; **title** &nbsp; &nbsp; &nbsp; The UTF-8 encoded window title.
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const char*`] | **title** | The UTF-8 encoded window title. |
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -20,23 +22,98 @@ Using standard string:
 ```c++
 void set_window_title(const std::string title);
 ```
- &nbsp; **Parameters**<br />
- &nbsp; &nbsp; [`std::string`] &nbsp; &nbsp; &nbsp; **title** &nbsp; &nbsp; &nbsp; The UTF-8 encoded window title.
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`std::string`] | **title** | The UTF-8 encoded window title. |
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
 
-### 2.2.4 Window size
+___
+
+### 2.2.2 Window size
+
 This function changes the size of the window, use negative values to equalize window and monitor width or/and height. For full screen windows, the specified size becomes the new resolution of the window. The window is resized to fit the resolution of the set video mode.
 ```c++
 void set_window_size(const int width, const int height);
 ```
  &nbsp; **Parameters**
 
-| type | Name | Description |
+| Type | Name | Description |
 | --- | --- | --- |
-| `const int` | **width** | Size in pixels of the window. Use any negative value to set the window's width equal to the monitor's resolution. |
-| `const int` | **height** | Size in pixels of the window. Use any negative value to set the window's height equal to the monitor's resolution. |
+| [`const int`] | **width** | Size in pixels of the window. Use any negative value to set the window's width equal to the monitor's resolution. |
+| [`const int`] | **height** | Size in pixels of the window. Use any negative value to set the window's height equal to the monitor's resolution. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.3 Window position
+
+Changes the window's position in screen, The origin of the coordinate system is at the top-left corner of the monitor.
+```c++
+void set_window_position(const int x, const int y);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const int`] | **x** | Position from the left side of the monitor in pixels. |
+| [`const int`] | **y** | Position from the top side of the monitor in pixels |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.4 Maximize window
+
+Maximizes to fit all the monitor or resizes back the window to its defined width and height.
+```c++
+void maximize_window(const bool maximized = true);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const bool`] | **maximized** | Set this to `true` to maximize or `false` to restore the window size back to `width` and `height`. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.5 Minimize window
+
+Minimizes the window or resizes it back to its defined width and height.
+```c++
+void minimize_window(const bool minimized = true);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const bool`] | **minimized** | Set this to `true` to minimize or `false` to restore the window size back to `width` and `height`. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.6 Full screen window
+
+Makes the window full screen or resizes back the window to its defined width and height. **This will hide the title and launcher bar**.
+```c++
+void full_screen(const bool make_full = true);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const bool`] | **make_full** | Set this to `true` to make full screen or `false` to restore the window size back to `width` and `height`. |
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
