@@ -6,3 +6,5 @@
     * [[Installing Eigen|1-installation-guide#112-installing-eigen]]
     * [[Installing OpenGL and graphics' drivers|1-Installation-guide#113-install-opengl]]
 * [[Core|2-core]]
+  * [[List of all members|2-Core#211-list-of-all-members]]
+  * [[Window management|2-Core#22-window-management]]
