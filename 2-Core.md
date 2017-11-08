@@ -48,18 +48,18 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[wait_for_events|2-core#228-wait-for-events]](double timeout)</td>
+      <td>[[wait_for_events|2-core#227-wait-for-events]](const double timeout)</td>
     </tr>
     <tr>
       <td>void</td>
-      <td>[[process_pending_events|2-core#228-process-pending-events]]()</td>
+      <td>[[process_pending_events|2-core#228-processing-pending-events]]()</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td>int</td>
       <td>[[execute|2-core#229-execute]]()</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td>int</td>
       <td>[[execute|2-core#229-execute]](const int width, const int height, const char *title = "Torero",
               const bool full_screen = true, const bool maximized = false)</td>
     </tr>
@@ -179,6 +179,43 @@ void full_screen(const bool make_full = true);
 | Type | Name | Description |
 | --- | --- | --- |
 | [`const bool`] | **make_full** | Set this to `true` to make full screen or `false` to restore the window size back to `width` and `height`. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.7 Wait for events
+
+Waits until an event is triggered (mouse, keyboard, etc).
+```c++
+void wait_for_events();
+```
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+___
+Waits until an event is triggered (mouse, keyboard, etc) or until the timeout (in seconds) has passed.
+```c++
+void wait_for_events(const double timeout);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const double`] | **timeout** | Time in seconds to wait if event is not triggered. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.8 Processing pending events
+
+Processes all pending events.
+```c++
+void process_pending_events();
+```
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
