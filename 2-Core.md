@@ -65,6 +65,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
   </tbody>
 </table>
+<br/>
 
 ## 2.2 Window management
 
@@ -256,3 +257,19 @@ int execute(const bool infinite_loop = true, const int width, const int height,
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return the type of error if the window was not created properly; `EXIT_SUCCESS`, `GLFW_NOT_LOADED`, `WINDOW_NOT_LOADED`, `GLAD_NOT_LOADED` or `EXISTING_WINDOW`.
+<br/><br/>
+## 2.3 Camera management
+
+### 2.3.1 Settting camera position
+
+Changes the position of the camera, note that is only the location of the camera, the point that the camera is aiming will not be modified.
+```c++
+void camera_set_position(const float x = -12.0f, const float y = 0.0f, const float z = 5.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **x** | Position in meters in the X axis. |
+| [`const float`] | **y** | Position in meters in the Y axis. |
+| [`const float`] | **z** | Position in meters in the Z axis. |
