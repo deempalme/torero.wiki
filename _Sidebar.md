@@ -1,5 +1,5 @@
 # Table of contents
-* [Home|home]]
+* [[Home|Home]]
 * [[1 Installation guide|1-installation-guide]]
   * [[1.1 Installation guide for ubuntu|1 Installation guide#11-installation-guide-for-ubuntu]]
     * [[1.1.1 Installing Boost|1-installation-guide#111-installing-boost]]
