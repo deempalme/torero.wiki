@@ -6,5 +6,5 @@ You should read the [[installation guide|1 Installation guide]] to setup all the
 
 There are guides for each section of the API:
 
-  * Core – Main window.
+  * [[Core|2-core]] – Main window.
   * Point cloud – Point cloud handler,displays point clouds, it could accept different data structure inputs compatible with ROS, PCL and onwer defined data structure.
