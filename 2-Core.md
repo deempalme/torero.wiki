@@ -8,9 +8,63 @@ The section called **core** is "a must to have" if you want to use any of the ot
 
 ### 2.1.1 List of all members
 
-| return | member |
-| --- | --- |
-| void | [[set_window_title\(const char *title\)|2-core#221-window-title]] |
+<table>
+  <tbody>
+    <tr>
+      <th>return</th>
+      <th>member</th>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_title|2-core#221-window-title]](const char *title)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_title|2-core#221-window-title]](const std::string title)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_size|2-core#222-window-size]](const int width, const int height)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_position|2-core#223-window-position]](const int x, const int y)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[maximize_window|2-core#224-maximize-window]](const bool maximized = true)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[minimize_window|2-core#225-minimize-window]](const bool minimized = true)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[full_screen|2-core#226-full-screen-window]](const bool make_full = true)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[wait_for_events|2-core#227-wait-for-events]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[wait_for_events|2-core#228-wait-for-events]](double timeout)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[process_pending_events|2-core#228-process-pending-events]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[execute|2-core#229-execute]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[execute|2-core#229-execute]](const int width, const int height, const char *title = "Torero",
+              const bool full_screen = true, const bool maximized = false)</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 2.2 Window management
 
