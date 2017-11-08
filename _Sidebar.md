@@ -5,3 +5,4 @@
     * [[Installing Boost|1-installation-guide#111-installing-boost]]
     * [[Installing Eigen|1-installation-guide#112-installing-eigen]]
     * [[Installing OpenGL and graphics' drivers|1-Installation-guide#113-install-opengl]]
+* [[Core|2-core]]
