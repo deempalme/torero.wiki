@@ -76,7 +76,7 @@ It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeL
 
 ___
 
-### 1.1.3 Install OpenGL
+### 1.1.3 Installing OpenGL
 
   If is the first time using OpenGL it is necessary to install mesa and other libraries.
 
