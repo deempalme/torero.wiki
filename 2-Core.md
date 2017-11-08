@@ -1,6 +1,17 @@
-## 2.1 Introduction
+## 2.1 Description
 The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events, suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
-<br/><br/>
+
+| Header | `#include "includes/console.h"` |
+| --- | --- |
+| cmake | includes/console.h <br/> src/console.h |
+
+
+### 2.1.1 List of all members
+
+| return | member |
+| --- | --- |
+| void | [[set_window_title\(const char *title\)|2-core#221-window-title]] |
+
 ## 2.2 Window management
 
 ### 2.2.1 Window title
