@@ -15,20 +15,17 @@ The section called **core** is "a must to have" if you want to use any of the ot
       <th>member</th>
     </tr>
     <tr>
-      <td>void</td>
-      <td>[[set_window_title|2-core#221-window-title]](const char *title)</td>
+      <td>int</td>
+      <td>[[execute|2-core#229-execute-window]](const bool infinite_loop = true)</td>
+    </tr>
+    <tr>
+      <td>int</td>
+      <td>[[execute|2-core#229-execute-window]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
+              const bool full_screen = true, const bool maximized = false)</td>
     </tr>
     <tr>
       <td>void</td>
-      <td>[[set_window_title|2-core#221-window-title]](const std::string title)</td>
-    </tr>
-    <tr>
-      <td>void</td>
-      <td>[[set_window_size|2-core#222-window-size]](const int width, const int height)</td>
-    </tr>
-    <tr>
-      <td>void</td>
-      <td>[[set_window_position|2-core#223-window-position]](const int x, const int y)</td>
+      <td>[[full_screen|2-core#226-full-screen-window]](const bool make_full = true)</td>
     </tr>
     <tr>
       <td>void</td>
@@ -40,7 +37,23 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[full_screen|2-core#226-full-screen-window]](const bool make_full = true)</td>
+      <td>[[process_pending_events|2-core#228-processing-pending-events]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_position|2-core#223-window-position]](const int x, const int y)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_size|2-core#222-window-size]](const int width, const int height)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_title|2-core#221-window-title]](const char *title)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[set_window_title|2-core#221-window-title]](const std::string title)</td>
     </tr>
     <tr>
       <td>void</td>
@@ -49,19 +62,6 @@ The section called **core** is "a must to have" if you want to use any of the ot
     <tr>
       <td>void</td>
       <td>[[wait_for_events|2-core#227-wait-for-events]](const double timeout)</td>
-    </tr>
-    <tr>
-      <td>void</td>
-      <td>[[process_pending_events|2-core#228-processing-pending-events]]()</td>
-    </tr>
-    <tr>
-      <td>int</td>
-      <td>[[execute|2-core#229-execute]]()</td>
-    </tr>
-    <tr>
-      <td>int</td>
-      <td>[[execute|2-core#229-execute]](const int width, const int height, const char *title = "Torero",
-              const bool full_screen = true, const bool maximized = false)</td>
     </tr>
   </tbody>
 </table>
@@ -219,3 +219,40 @@ void process_pending_events();
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 2.2.9 Execute window
+
+This is the main function; it will open a new window with predefined properties or properties defined by the user suchlike, width, height, title, etc. If `infinite_loop = true` then, it will maintain the window open until a close event is triggered.
+```c++
+int execute(const bool infinite_loop = true);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const bool`] | **infinite_loop** | if set to `true` it will maintain the window open until close event. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return the type of error if the window was not created properly; `EXIT_SUCCESS`, `GLFW_NOT_LOADED`, `WINDOW_NOT_LOADED`, `GLAD_NOT_LOADED` or `EXISTING_WINDOW`.
+___
+This also configures several values at the same time:
+```c++
+int execute(const bool infinite_loop = true, const int width, const int height,
+            const char *title = "Torero", const bool full_screen = true,
+            const bool maximized = false
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const bool`] | **infinite_loop** | if set to `true` it will maintain the window open until close event. |
+| [`const int`] | **width** | Window's width in pixels. |
+| [`const int`] | **height** | Window's height in pixels. |
+| [`const char*`] | **title** | The UTF-8 encoded window's title. |
+| [`const bool`] | **full_screen** | if set to `true` it will make the window full screen. |
+| [`const bool`] | **maximized** | if set to `true` it will maximize the window, ignored if `full_screen = true`. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return the type of error if the window was not created properly; `EXIT_SUCCESS`, `GLFW_NOT_LOADED`, `WINDOW_NOT_LOADED`, `GLAD_NOT_LOADED` or `EXISTING_WINDOW`.
