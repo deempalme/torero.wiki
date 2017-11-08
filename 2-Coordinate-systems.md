@@ -1,5 +1,5 @@
 [[images/coordinate_system.jpg|alt=Coordinate System]]
-The visualizer uses three different coordinate systems, the axes differ from standard mathematical coordinate model.
+The visualizer uses three different coordinate systems, the axes differ from standard mathematical coordinate model because the **X axis** points to vehicle's forwards and **Y axis** points to the vehicle's leftwards.
 
 ## 2.1 Vehicle frame
 [[images/vehicle_frame.jpg|alt=Vehicle frame]]
