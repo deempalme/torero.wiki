@@ -16,7 +16,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[camera_isometric_view|2-Core#238-setting-isometric-view]]()</td>
+      <td>[[camera_isometric_view|2-Core#237-change-view-to-top-view]]()</td>
     </tr>
     <tr>
       <td>void</td>
@@ -40,7 +40,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[camera_top_view|2-Core#237-setting-top-view]]()</td>
+      <td>[[camera_top_view|2-Core#237-change-view-to-top-view]]()</td>
     </tr>
     <tr>
       <td>void</td>
