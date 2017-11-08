@@ -25,3 +25,18 @@ void set_window_title(const std::string title);
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
+
+### 2.2.4 Window size
+This function changes the size of the window, use negative values to equalize window and monitor width or/and height. For full screen windows, the specified size becomes the new resolution of the window. The window is resized to fit the resolution of the set video mode.
+```c++
+void set_window_size(const int width, const int height);
+```
+ &nbsp; **Parameters**
+
+| type | Name | Description |
+| --- | --- | --- |
+| `const int` | **width** | Size in pixels of the window. Use any negative value to set the window's width equal to the monitor's resolution. |
+| `const int` | **height** | Size in pixels of the window. Use any negative value to set the window's height equal to the monitor's resolution. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
