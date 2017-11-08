@@ -273,3 +273,99 @@ void camera_set_position(const float x = -12.0f, const float y = 0.0f, const flo
 | [`const float`] | **x** | Position in meters in the X axis. |
 | [`const float`] | **y** | Position in meters in the Y axis. |
 | [`const float`] | **z** | Position in meters in the Z axis. |
+
+___
+
+### 2.3.2 Settting camera target position
+
+This specifies the point which the camera is looking.
+```c++
+void camera_set_target(const float x = 0.0f, const float y = 0.0f, const float z = 0.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **x** | Position in meters in the X axis. |
+| [`const float`] | **y** | Position in meters in the Y axis. |
+| [`const float`] | **z** | Position in meters in the Z axis. |
+
+___
+
+### 2.3.3 Settting camera upwards direction
+
+Changes the rotation of the camera, changes the upward side of the camera. You must introduce the coordinates of a **normalized** vector, this vector represents the camera orientation, by default is pointing up parallel to Y axis.
+```c++
+void camera_set_up(const float x = 0.0f, const float y = 0.0f, const float z = 1.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **x** | Position in meters in the X axis, must be normalized. |
+| [`const float`] | **y** | Position in meters in the Y axis, must be normalized. |
+| [`const float`] | **z** | Position in meters in the Z axis, must be normalized. |
+
+___
+
+### 2.3.4 Rotate camera
+
+Multiplies the Camera position by a rotation matrix using euler angles (the center is the camera target's position), the angles are in **RADIANS**.
+```c++
+void camera_rotate(const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **pitch** | Pitch angle in radians. |
+| [`const float`] | **yaw** | Yaw angle in radians. |
+| [`const float`] | **roll** | Roll angle in radians. |
+
+___
+
+### 2.3.5 Translate camera
+
+Multiplies the Camera position by a translation matrix (the center is the camera target's position).
+```c++
+void camera_translate(const float x = 0.0f, const float y = 0.0f, const float z = 0.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **x** | Distance in X axis to translate. |
+| [`const float`] | **y** | Distance in Y axis to translate. |
+| [`const float`] | **z** | Distance in Z axis to translate. |
+
+___
+
+### 2.3.6 Setting camera zoom
+
+This changes the scenary zoom, maximum = 0.05 : minimum = 15. The smaller the zoom factor is, the closer to the target the camera position becomes.
+```c++
+void camera_set_zoom(const float zoom = 1.0f);
+```
+ &nbsp; **Parameters**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`const float`] | **zoom** | Zoom factor, if `zoom = 0.05` then, the camera position **vector** is multiplied for 0.05 |
+
+___
+
+### 2.3.7 Setting top view
+
+Changes the view to **Top view**.
+```c++
+void camera_top_view();
+```
+
+___
+
+### 2.3.8 Setting isometric view
+
+Changes the view to **Isometric view**.
+```c++
+void camera_isometric_view();
+```
