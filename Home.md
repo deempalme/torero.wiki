@@ -8,15 +8,3 @@ There are guides for each section of the API:
 
   * [[Core|2-core]] – Main window.
   * Point cloud – Point cloud handler,displays point clouds, it could accept different data structure inputs compatible with ROS, PCL and onwer defined data structure.
-
-## Coordinate systems
-The visualizer uses three different coordinate systems, the axes differ from standard mathematical coordinate model.
-
-### Vehicle frame
-The vehicle coordinate system moves and rotates with the vehicle, the center is located at the middle of the rear tire's axis.
-
-### Navigation frame
-The Navigation coordinate system moves with the vehicle but **does not rotate**, the **Y axis** is always pointing **east**, the center is located at the middle of the rear tire's axis.
-
-### Fixed frame
-The Fixed coordinate system **does not move or rotate**, the **Y axis** is always pointing **east**, the center is located at the **Latitude 0°** and **Longitude 0°**.
