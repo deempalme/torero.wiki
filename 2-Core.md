@@ -15,6 +15,38 @@ The section called **core** is "a must to have" if you want to use any of the ot
       <th>member</th>
     </tr>
     <tr>
+      <td>void</td>
+      <td>[[camera_isometric_view|2-Core#238-setting-isometric-view]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_rotate|2-Core#234-rotate-camera]](const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_set_position|2-Core#231-settting-camera-position]](const float x = -12.0f, const float y = 0.0f, const float z = 5.0f)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_set_target|2-Core#232-settting-camera-target-position]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_set_up|2-Core#233-settting-camera-upwards-direction]](const float x = 0.0f, const float y = 0.0f, const float z = 1.0f)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_set_zoom|2-Core#236-setting-camera-zoom]](const float zoom = 1.0f)</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_top_view|2-Core#237-setting-top-view]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[camera_translate|2-Core#235-translate-camera]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
+    </tr>
+    <tr>
       <td>int</td>
       <td>[[execute|2-core#229-execute-window]](const bool infinite_loop = true)</td>
     </tr>
@@ -354,7 +386,7 @@ void camera_set_zoom(const float zoom = 1.0f);
 
 ___
 
-### 2.3.7 Setting top view
+### 2.3.7 Change view to top view
 
 Changes the view to **Top view**.
 ```c++
@@ -363,7 +395,7 @@ void camera_top_view();
 
 ___
 
-### 2.3.8 Setting isometric view
+### 2.3.8 Change view to isometric view
 
 Changes the view to **Isometric view**.
 ```c++
