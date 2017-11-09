@@ -117,6 +117,25 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
   </tbody>
 </table>
+
+### 3.1.2 List of all public signals
+
+<table>
+  <tbody>
+    <tr>
+      <th>type</th>
+      <th>name</th>
+    </tr>
+    <tr>
+      <td><code>boost::signals2::signal<void ()>*</code></td>
+      <td>[[updated_camera_signal|3-Core#338-change-view-to-isometric-view]]()</td>
+    </tr>
+    <tr>
+      <td><code>boost::signals2::signal<void ()>*</code></td>
+      <td>[[updated_screen_signal|3-Core#338-change-view-to-isometric-view]]()</td>
+    </tr>
+  </tbody>
+</table>
 <br/>
 
 ## 3.2 Window management
@@ -468,4 +487,22 @@ ___
 Returns the **non-translated** multiplied matrix between **perspective and view** transformation matrices. **Note:* this matrix only contains the **rotations** of pv_matrix and **not translations**.
 ```c++
 const Algebraica::mat4f &camera_matrix_static_perspective_view();
+```
+<br/><br/>
+## 3.4 Public signals
+
+### 3.4.1 Signal triggered by camera changes
+
+This signal is triggered every time the camera is modified, for example: rotation, translation, zoom, etc. You can obtain the address to this signal by using the following function, to manage such connection is recommended to use `boost::signals2::connection` to connect or disconnect it from your own functions.
+```c++
+boost::signals2::signal<void ()> *updated_camera_signal();
+```
+
+___
+
+### 3.4.2 Signal triggered when the OpenGL screen is redrawn
+
+This signal is triggered every time the OpenGL screen is redrawn; every time you see a change in the window's screen this signal will be triggered. You can obtain the address to this signal by using the following function, to manage such connection is recommended to use `boost::signals2::connection` to connect or disconnect it from your own functions.
+```c++
+boost::signals2::signal<void ()> *updated_screen_signal();
 ```
