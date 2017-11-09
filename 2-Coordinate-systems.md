@@ -2,7 +2,7 @@
 The visualizer uses three different coordinate systems, the axes differ from standard mathematical coordinate model because the **X axis** points to vehicle's forwards and **Y axis** points to the vehicle's leftwards.
 
 ## 2.1 Vehicle frame
-[[images/vehicle_frame.jpg|alt=Vehicle frame]]
+[[images/vehicle_frame.gif|alt=Vehicle frame]]<br/>
 The vehicle coordinate system moves and rotates with the vehicle, the center is located at the middle of the rear tire's axis.
 <br/><br/>
 ## 2.2 Navigation frame
