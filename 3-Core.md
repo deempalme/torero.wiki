@@ -16,7 +16,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[camera_isometric_view|3-Core#337-change-view-to-top-view]]()</td>
+      <td>[[camera_isometric_view|3-Core#337-change-view-to-isometric-view]]()</td>
     </tr>
     <tr>
       <td>void</td>
@@ -48,11 +48,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>int</td>
-      <td>[[execute|3-core#329-execute-window]](const bool infinite_loop = true)</td>
+      <td>[[execute|3-core#3210-execute-window]](const bool infinite_loop = true)</td>
     </tr>
     <tr>
       <td>int</td>
-      <td>[[execute|3-core#329-execute-window]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
+      <td>[[execute|3-core#3210-execute-window]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
               const bool full_screen = true, const bool maximized = false)</td>
     </tr>
     <tr>
@@ -69,7 +69,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[process_pending_events|3-core#328-processing-pending-events]]()</td>
+      <td>[[process_pending_events|3-core#329-processing-pending-events]]()</td>
+    </tr>
+    <tr>
+      <td>void</td>
+      <td>[[redraw_screen|3-core#327-redrawing-the-windows-screen]]()</td>
     </tr>
     <tr>
       <td>void</td>
@@ -89,11 +93,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[wait_for_events|3-core#327-wait-for-events]]()</td>
+      <td>[[wait_for_events|3-core#328-wait-for-events]]()</td>
     </tr>
     <tr>
       <td>void</td>
-      <td>[[wait_for_events|3-core#327-wait-for-events]](const double timeout)</td>
+      <td>[[wait_for_events|3-core#328-wait-for-events]](const double timeout)</td>
     </tr>
   </tbody>
 </table>
@@ -218,7 +222,19 @@ void full_screen(const bool make_full = true);
 
 ___
 
-### 3.2.7 Wait for events
+### 3.2.7 Redrawing the windows screen
+
+Redraws the whole window's screen, if you have updated data that have not been drawn in screen you could call this function. **Note:* try to call this function only when is really needed because is a big performance consumer, a **better practice** is to draw every element separately.
+```c++
+void redraw_screen();
+```
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 3.2.8 Wait for events
 
 Waits until an event is triggered (mouse, keyboard, etc).
 ```c++
@@ -243,7 +259,7 @@ void wait_for_events(const double timeout);
 
 ___
 
-### 3.2.8 Processing pending events
+### 3.2.9 Processing pending events
 
 Processes all pending events.
 ```c++
@@ -255,7 +271,7 @@ void process_pending_events();
 
 ___
 
-### 3.2.9 Execute window
+### 3.2.10 Execute window
 
 This is the main function; it will open a new window with predefined properties or properties defined by the user suchlike, width, height, title, etc. If `infinite_loop = true` then, it will maintain the window open until a close event is triggered.
 ```c++
