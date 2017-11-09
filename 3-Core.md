@@ -238,7 +238,7 @@ void full_screen(const bool make_full = true);
 
 ___
 
-### 3.2.7 Redrawing the windows screen
+### 3.2.7 Redrawing the window's screen
 
 Redraws the whole window's screen, if you have updated data that have not been drawn in screen you could call this function. **Note:* try to call this function only when is really needed because is a big performance consumer, a **better practice** is to draw every element separately.
 ```c++
