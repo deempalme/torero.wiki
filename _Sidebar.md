@@ -10,7 +10,7 @@
   * [[Navigation frame|2-Coordinate-systems#22-navigation-frame]]
   * [[Fixed frame|2-Coordinate-systems#23-fixed-frame]]
 * [[Core|3-core]]
-  * [[List of all members|3-Core#311-list-of-all-members]]
+  * [[List of all public members|3-Core#311-list-of-all-public-members]]
   * [[Window management|3-Core#32-window-management]]
     * [[Window title|3-Core#321-window-title]]
     * [[Window size|3-Core#322-window-size]]
