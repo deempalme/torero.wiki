@@ -6,7 +6,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
 | cmake | includes/console.h<br/> includes/definitions.h <br/> includes/types.h <br/> src/console.h |
 
 
-### 3.1.1 List of all members
+### 3.1.1 List of all public members
 
 <table>
   <tbody>
@@ -416,4 +416,40 @@ ___
 Changes the view to **Isometric view**.
 ```c++
 void camera_isometric_view();
+```
+
+___
+
+### 3.3.9 Obtaining the view transformation matrix
+
+Returns the **view** transformation matrix, this matrix is calculated using **look at** matrix transformation with the camera as parameter.
+```c++
+const Algebraica::mat4f &view_matrix();
+```
+
+___
+
+### 3.3.10 Obtaining the perspective transformation matrix
+
+Returns the **perspective** transformation matrix, this matrix is calculated using **perspective** matrix transformation with window's width and height as parameters to get the aspect radio. A near plane with value `NEAR_PLANE`, far plane with value `FAR_PLANE` and field of view with value `FIELD_OF_VIEW`.
+```c++
+const Algebraica::mat4f &perspective_matrix();
+```
+
+___
+
+### 3.3.11 Obtaining the multiplied matrix between perspective and view matrices
+
+Returns the multiplied matrix between **perspective and view** transformation matrices.
+```c++
+const Algebraica::mat4f &pv_matrix();
+```
+
+___
+
+### 3.3.12 Obtaining the non-translated multiplied matrix between perspective and view matrices
+
+Returns the **non-translated** multiplied matrix between **perspective and view** transformation matrices. **Note:* this matrix only contains the **rotations** of pv_matrix and **not translations**.
+```c++
+const Algebraica::mat4f &static_pv_matrix();
 ```
