@@ -6,7 +6,7 @@ The visualizer uses three different coordinate systems, the axes differ from sta
 The vehicle coordinate system moves and rotates with the vehicle, the center is located at the middle of the rear tire's axis.
 <br/><br/>
 ## 2.2 Navigation frame
-[[images/navigation_frame.jpg|alt=Navigation frame]]
+[[images/navigation_frame.gif|alt=Navigation frame]]<br/>
 The Navigation coordinate system moves with the vehicle but **does not rotate**, the **X axis** is always pointing **east**, the center is located at the middle of the rear tire's axis.
 <br/><br/>
 ## 2.3 Fixed frame
