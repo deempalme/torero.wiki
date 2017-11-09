@@ -1,12 +1,12 @@
 ## 3.1 Description
-The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events, suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
+The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
 
 | Header | `#include "includes/console.h"` |
 | --- | --- |
-| cmake | includes/console.h <br/> src/console.h |
+| cmake | includes/console.h<br/> includes/definitions.h <br/> includes/types.h <br/> src/console.h |
 
 
-### 3.1.1 List of all members
+### 3.1.1 List of all public members
 
 <table>
   <tbody>
@@ -15,85 +15,105 @@ The section called **core** is "a must to have" if you want to use any of the ot
       <th>member</th>
     </tr>
     <tr>
-      <td>void</td>
-      <td>[[camera_isometric_view|3-Core#337-change-view-to-top-view]]()</td>
+      <td><code>void</code></td>
+      <td>[[camera_isometric_view|3-Core#338-change-view-to-isometric-view]]()</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>const Algebraica::mat4f&</code></td>
+      <td>[[camera_matrix_perspective|3-Core#3310-obtaining-the-perspective-transformation-matrix]]()</td>
+    </tr>
+    <tr>
+      <td><code>const Algebraica::mat4f&</code></td>
+      <td>[[camera_matrix_perspective_view|3-Core#3311-obtaining-the-multiplied-matrix-between-perspective-and-view-matrices]]()</td>
+    </tr>
+    <tr>
+      <td><code>const Algebraica::mat4f&</code></td>
+      <td>[[camera_matrix_static_perspective_view|3-Core#3312-obtaining-the-non-translated-multiplied-matrix-between-perspective-and-view-matrices]]()</td>
+    </tr>
+    <tr>
+      <td><code>const Algebraica::mat4f&</code></td>
+      <td>[[camera_matrix_view|3-Core#339-obtaining-the-view-transformation-matrix]]()</td>
+    </tr>
+    <tr>
+      <td><code>void</code></td>
       <td>[[camera_rotate|3-Core#334-rotate-camera]](const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_set_position|3-Core#331-setting-camera-position]](const float x = -12.0f, const float y = 0.0f, const float z = 5.0f)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_set_target|3-Core#332-setting-camera-target-position]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_set_up|3-Core#333-setting-camera-upwards-direction]](const float x = 0.0f, const float y = 0.0f, const float z = 1.0f)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_set_zoom|3-Core#336-setting-camera-zoom]](const float zoom = 1.0f)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_top_view|3-Core#337-change-view-to-top-view]]()</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[camera_translate|3-Core#335-translate-camera]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
     </tr>
     <tr>
-      <td>int</td>
-      <td>[[execute|3-core#329-execute-window]](const bool infinite_loop = true)</td>
+      <td><code>int</code></td>
+      <td>[[execute|3-core#3210-execute-window]](const bool infinite_loop = true)</td>
     </tr>
     <tr>
-      <td>int</td>
-      <td>[[execute|3-core#329-execute-window]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
+      <td><code>int</code></td>
+      <td>[[execute|3-core#3210-execute-window]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
               const bool full_screen = true, const bool maximized = false)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[full_screen|3-core#326-full-screen-window]](const bool make_full = true)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[maximize_window|3-core#324-maximize-window]](const bool maximized = true)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[minimize_window|3-core#325-minimize-window]](const bool minimized = true)</td>
     </tr>
     <tr>
-      <td>void</td>
-      <td>[[process_pending_events|3-core#328-processing-pending-events]]()</td>
+      <td><code>void</code></td>
+      <td>[[process_pending_events|3-core#329-processing-pending-events]]()</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
+      <td>[[redraw_screen|3-core#327-redrawing-the-windows-screen]]()</td>
+    </tr>
+    <tr>
+      <td><code>void</code></td>
       <td>[[set_window_position|3-core#323-window-position]](const int x, const int y)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[set_window_size|3-core#322-window-size]](const int width, const int height)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[set_window_title|3-core#321-window-title]](const char *title)</td>
     </tr>
     <tr>
-      <td>void</td>
+      <td><code>void</code></td>
       <td>[[set_window_title|3-core#321-window-title]](const std::string title)</td>
     </tr>
     <tr>
-      <td>void</td>
-      <td>[[wait_for_events|3-core#327-wait-for-events]]()</td>
+      <td><code>void</code></td>
+      <td>[[wait_for_events|3-core#328-wait-for-events]]()</td>
     </tr>
     <tr>
-      <td>void</td>
-      <td>[[wait_for_events|3-core#327-wait-for-events]](const double timeout)</td>
+      <td><code>void</code></td>
+      <td>[[wait_for_events|3-core#328-wait-for-events]](const double timeout)</td>
     </tr>
   </tbody>
 </table>
@@ -218,7 +238,19 @@ void full_screen(const bool make_full = true);
 
 ___
 
-### 3.2.7 Wait for events
+### 3.2.7 Redrawing the window's screen
+
+Redraws the whole window's screen, if you have updated data that have not been drawn in screen you could call this function. **Note:* try to call this function only when is really needed because is a big performance consumer, a **better practice** is to draw every element separately.
+```c++
+void redraw_screen();
+```
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+
+___
+
+### 3.2.8 Wait for events
 
 Waits until an event is triggered (mouse, keyboard, etc).
 ```c++
@@ -243,7 +275,7 @@ void wait_for_events(const double timeout);
 
 ___
 
-### 3.2.8 Processing pending events
+### 3.2.9 Processing pending events
 
 Processes all pending events.
 ```c++
@@ -255,7 +287,7 @@ void process_pending_events();
 
 ___
 
-### 3.2.9 Execute window
+### 3.2.10 Execute window
 
 This is the main function; it will open a new window with predefined properties or properties defined by the user suchlike, width, height, title, etc. If `infinite_loop = true` then, it will maintain the window open until a close event is triggered.
 ```c++
@@ -400,4 +432,40 @@ ___
 Changes the view to **Isometric view**.
 ```c++
 void camera_isometric_view();
+```
+
+___
+
+### 3.3.9 Obtaining the view transformation matrix
+
+Returns the **view** transformation matrix, this matrix is calculated using **look at** matrix transformation with the camera as parameter.
+```c++
+const Algebraica::mat4f &camera_matrix_view();
+```
+
+___
+
+### 3.3.10 Obtaining the perspective transformation matrix
+
+Returns the **perspective** transformation matrix, this matrix is calculated using **perspective** matrix transformation with window's width and height as parameters to get the aspect radio. A near plane with value `NEAR_PLANE`, far plane with value `FAR_PLANE` and field of view with value `FIELD_OF_VIEW`.
+```c++
+const Algebraica::mat4f &camera_matrix_perspective();
+```
+
+___
+
+### 3.3.11 Obtaining the multiplied matrix between perspective and view matrices
+
+Returns the multiplied matrix between **perspective and view** transformation matrices.
+```c++
+const Algebraica::mat4f &camera_matrix_perspective_view();
+```
+
+___
+
+### 3.3.12 Obtaining the non-translated multiplied matrix between perspective and view matrices
+
+Returns the **non-translated** multiplied matrix between **perspective and view** transformation matrices. **Note:* this matrix only contains the **rotations** of pv_matrix and **not translations**.
+```c++
+const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
