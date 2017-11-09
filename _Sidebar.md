@@ -18,7 +18,7 @@
     * [[Maximize window|3-Core#324-maximize-window]]
     * [[Minimize window|3-Core#325-minimize-window]]
     * [[Full screen window|3-Core#326-full-screen-window]]
-    * [[Redrawing the windows screen|3-Core#327-redrawing-the-windows-screen]]
+    * [[Redrawing the window's screen|3-Core#327-redrawing-the-windows-screen]]
     * [[Wait for events|3-Core#327-wait-for-events]]
     * [[Processing pending events|3-Core#328-processing-pending-events]]
     * [[Execute window|3-Core#329-execute-window]]
