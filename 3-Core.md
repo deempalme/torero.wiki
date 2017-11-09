@@ -438,7 +438,8 @@ ___
 
 ### 3.3.9 Obtaining the view transformation matrix
 
-Returns the **view** transformation matrix, this matrix is calculated using **look at** matrix transformation with the camview_matrix```c++
+Returns the **view** transformation matrix, this matrix is calculated using **look at** matrix transformation with the camera as parameter.
+```c++
 const Algebraica::mat4f &camera_matrix_view();
 ```
 
@@ -446,7 +447,9 @@ ___
 
 ### 3.3.10 Obtaining the perspective transformation matrix
 
-Returns the **perspective** transformation matrix, this matrix is calculated using **perspective** matrix transformation with window's width and height as parameters to get the aspect radio. A near plane with value `NEAR_PLANE`, far plane with value `FAR_PLANE` and field of view with valueperspective_matrixconst Algebraica::mat4f &camera_matrix_perspective();
+Returns the **perspective** transformation matrix, this matrix is calculated using **perspective** matrix transformation with window's width and height as parameters to get the aspect radio. A near plane with value `NEAR_PLANE`, far plane with value `FAR_PLANE` and field of view with value `FIELD_OF_VIEW`.
+```c++
+const Algebraica::mat4f &camera_matrix_perspective();
 ```
 
 ___
