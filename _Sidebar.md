@@ -11,6 +11,7 @@
   * [[Fixed frame|2-Coordinate-systems#23-fixed-frame]]
 * [[Core|3-core]]
   * [[List of all public members|3-Core#311-list-of-all-public-members]]
+  * [[List of all public signals|3-Core#312-list-of-all-public-signals]]
   * [[Window management|3-Core#32-window-management]]
     * [[Window title|3-Core#321-window-title]]
     * [[Window size|3-Core#322-window-size]]
