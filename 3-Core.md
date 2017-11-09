@@ -16,7 +16,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td>void</td>
-      <td>[[camera_isometric_view|3-Core#337-change-view-to-isometric-view]]()</td>
+      <td>[[camera_isometric_view|3-Core#338-change-view-to-isometric-view]]()</td>
     </tr>
     <tr>
       <td>void</td>
