@@ -128,11 +128,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[updated_camera_signal|3-Core#338-change-view-to-isometric-view]]()</td>
+      <td>[[updated_camera_signal|3-Core#341-signal-triggered-by-camera-changes]]()</td>
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[updated_screen_signal|3-Core#338-change-view-to-isometric-view]]()</td>
+      <td>[[updated_screen_signal|3-Core#342-signal-triggered-when-the-opengl-screen-is-redrawn]]()</td>
     </tr>
   </tbody>
 </table>
@@ -488,7 +488,8 @@ Returns the **non-translated** multiplied matrix between **perspective and view*
 ```c++
 const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
-<br/><br/>
+<br/>
+
 ## 3.4 Public signals
 
 ### 3.4.1 Signal triggered by camera changes
