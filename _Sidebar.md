@@ -35,3 +35,6 @@
     * [[Obtaining the perspective transformation matrix|3-Core#3310-obtaining-the-perspective-transformation-matrix]]
     * [[Obtaining the multiplied matrix between perspective and view matrices|3-Core#3311-obtaining-the-multiplied-matrix-between-perspective-and-view-matrices]]
     * [[Obtaining the non-translated multiplied matrix between perspective and view matrices|3-Core#3312-obtaining-the-non-translated-multiplied-matrix-between-perspective-and-view-matrices]]
+  * [[Public signals|3-Core#34-public-signals]]
+    * [[Signal triggered by camera changes|3-Core#341-signal-triggered-by-camera-changes]]
+    * [[Signal triggered when the OpenGL screen is redrawn|3-Core#342-signal-triggered-when-the-opengl-screen-is redrawn]]
