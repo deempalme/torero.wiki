@@ -103,3 +103,10 @@ ___
   4. Click in the button __Apply changes__
   5. Restart the computer
 
+___
+
+### 1.1.4 Ready to run
+
+  The code should be by now ready to be compiled, open the file CMakeLists.txt inside the main **Torero** folder with your most beloved compiler or framework *(Qt is the best)* and build it.
+<br/><br/>
+
