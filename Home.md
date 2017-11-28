@@ -8,5 +8,7 @@ Don't forget to observe which [[coordinate systems|Coordinate-systems]] the visu
 
 There are guides for each section of the API:
 
-  * [[Core|3-core]] – Main window.
-  * Point cloud – Point cloud handler, displays point clouds, it could accept different data structure inputs compatible with ROS, PCL and onwer defined data structure.
+  * [[Core|3-core]] – Main window handler, controls the program's screen where everything is displayed.
+  * Point cloud manager – Handles **point clouds**, it could accept different data structure inputs compatible with ROS, PCL and onwer defined data structure.
+  * Object manager – Handles objects suchlike **boxes**, **cylinders**, **squares** and **circles**.
+  * 3D Models manager – Handles **three-dimensional models** created with design software, suchlike, *blender*, *SolidWorks*, etc.
