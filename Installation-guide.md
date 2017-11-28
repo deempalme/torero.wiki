@@ -1,6 +1,6 @@
-## 1.1 Installation guide for Ubuntu
+## Installation guide for Ubuntu
 
-### 1.1.1 Installing Boost
+### Installing Boost
 
 Boost libraries must be installed. To install them, use the following commands in ubuntu terminal:
 
@@ -12,11 +12,11 @@ aptitude search boost
 
 ___
 
-### 1.1.2 Installing Eigen
+### Installing Eigen
 
 It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeLists.txt in the main folder of "Torero":
 
-#### 1.1.2.1 Changing the Eigen version
+#### Changing the Eigen version
 
 1. Open the file CMakeLists.txt located in the "Torero" main folder
 2. Go to the line
@@ -41,7 +41,7 @@ It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeL
    #include "Eigen/Geometry"
    ```
 
-#### 1.1.2.2 Downloading and installation of Eigen
+#### Downloading and installation of Eigen
 
 1. Download eigen from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
 2. Unzip the file
@@ -76,7 +76,7 @@ It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeL
 
 ___
 
-### 1.1.3 Installing OpenGL
+### Installing OpenGL
 
   If is the first time using OpenGL it is necessary to install mesa and other libraries.
 
@@ -87,12 +87,12 @@ ___
 
      ```
 
-#### 1.1.3.1 Installation of the latest Graphics' card drivers
+#### Installation of the latest Graphics' card drivers
 
   This visualization version works only with OpenGL 4.2 or supperior, most of new processors support it. **To increase performance** always use the graphics' card if you have one.
 
 
-##### 1.1.3.1.1 Steps to install latest drivers
+##### Steps to install latest drivers
 
   1. Go to ubuntu terminal and introduce the next command:
      ```
@@ -105,7 +105,7 @@ ___
 
 ___
 
-### 1.1.4 Ready to run
+### Ready to run
 
   The code should be by now ready to be compiled, open the file CMakeLists.txt inside the main **Torero** folder with your most beloved compiler or framework *(Qt is the best)* and build it.
 <br/><br/>
