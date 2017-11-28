@@ -104,9 +104,27 @@ ___
   5. Restart the computer
 
 ___
+<br/>
 
-### Ready to run
+## Adding the library to your project
 
-  The code should be by now ready to be compiled, open the file CMakeLists.txt inside the main **Torero** folder with your most beloved compiler or framework *(Qt is the best)* and build it.
+  You must copy the **torero** folder (*or make a link [ubuntu] or shortcut [windows]*) into your project's folder and add/modify the next lines in your **CMakeLists.txt**:
+
+```Cmake
+# Tripe points (...) represent possible content that may 
+# already exist in your CMakeLists.txt
+...
+# Replace <torero_folder_path> with the actual folder path
+add_subdirectory(<torero_folder_path>)
+include_directories(${TORERO_DIRS})
+...
+# Replace <project_name> with the actual project name
+target_link_libraries(<project_name>
+  ...
+  ${TORERO_LIB}
+  ...
+)
+...
+```
 <br/><br/>
 
