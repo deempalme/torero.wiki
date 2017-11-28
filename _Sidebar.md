@@ -5,6 +5,7 @@
     * [[Installing Boost|installation-guide#installing-boost]]
     * [[Installing Eigen|installation-guide#installing-eigen]]
     * [[Installing OpenGL and graphics' drivers|Installation-guide#installing-opengl]]
+  * [[Adding the library to your project|Installation-guide#adding-the-library-to-your-project]]
 * [[Coordinate systems|Coordinate-systems]]
   * [[Vehicle frame|Coordinate-systems#vehicle-frame]]
   * [[Navigation frame|Coordinate-systems#navigation-frame]]
