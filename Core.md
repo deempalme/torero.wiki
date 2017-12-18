@@ -643,7 +643,7 @@ const Algebraica::vec3f &camera_position();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::vec3f&`] &nbsp; | &nbsp; 3D vector width camera position.
+ &nbsp; &nbsp; [`const Algebraica::vec3f&`] &nbsp; | &nbsp; 3D vector with camera position.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
