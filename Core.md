@@ -36,7 +36,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const Algebraica::vec3f&</code></td>
-      <td>[[camera_position|Core#obtaining-camera-position]](<code>const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f</code>)</td>
+      <td>[[camera_position|Core#obtaining-the-camera-position]](<code>const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -56,7 +56,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_set_zoom|Core#setting-camera-zoom]](<code>const float zoom = 1.0f</code>)</td>
+      <td>[[camera_set_zoom|Core#setting-cameras-zoom]](<code>const float zoom = 1.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -77,7 +77,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
-      <td>[[fixed_frame|Core#obtaining-the-vehicle-frame-transformation-matrix]]()</td>
+      <td>[[fixed_frame|Core#obtaining-the-fixed-frame-transformation-matrix]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -129,7 +129,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[swap_buffers|Core#changing-between-framebuffers-OpenGL]]()</td>
+      <td>[[swap_buffers|Core#changing-between-framebuffers-opengl]]()</td>
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
@@ -168,11 +168,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[signal_updated_screen|Core#signal-triggered-when-the-opengl-screen-is-redrawn]]()</td>
+      <td>[[signal_updated_screen|Core#signal-triggered-when-the-opengls-screen-is-redrawn]]()</td>
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[syncronize|Core#signal-triggered-when-opengls-screen-is-redrawn]](<code>Visualizer::Order object</code>)</td>
+      <td>[[syncronize|Core#signal-triggered-when-the-opengls-screen-is-redrawn]](<code>Visualizer::Order object</code>)</td>
     </tr>
   </tbody>
 </table>
@@ -628,11 +628,11 @@ Returns the **non-translated** multiplied matrix between **perspective and view*
 const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
 
-&nbsp; **Returns**
-&nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
 
-&nbsp; **Errors**<br />
-&nbsp; &nbsp; This will return error if the window was not created properly.
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Obtaining the camera position
@@ -647,6 +647,51 @@ const Algebraica::vec3f &camera_position();
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
+<br/>
+
+## Scene's frame matrices
+
+### Obtaining the "fixed frame" transformation matrix
+
+This function returns the *address* to the **fixed frame** transformation matrix, its origins is the Latitude and Longitude 0° (see [[coordinate system|Coordinate-systems#fixed-frame]] for more information).
+```c++
+const Algebraica::mat4f *fixed_frame();
+```
+
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+___
+
+### Obtaining the "vehicle frame" transformation matrix
+
+This function returns the *address* to the **vehicle frame** transformation matrix, its origins is at the center of the rear wheel axis (see [[coordinate system|Coordinate-systems#vehicle-frame]] for more information).
+```c++
+const Algebraica::mat4f *vehicle_frame();
+```
+
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+___
+
+### Obtaining the "navigation frame" transformation matrix
+
+This function returns the *address* to the **navigation frame** transformation matrix, its origins is at the center of the rear wheel axis but it does NOT rotate (see [[coordinate system|Coordinate-systems#navigation-frame]] for more information).
+```c++
+const Algebraica::mat4f *navigation_frame();
+```
+
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **navigation frame** transformation matrix.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+___
 <br/>
 
 ## Public signals
