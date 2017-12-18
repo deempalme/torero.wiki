@@ -133,7 +133,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
-      <td>[[vehicle_frame|Core#obtaining-the-navigation-frame-transformation-matrix]]()</td>
+      <td>[[vehicle_frame|Core#obtaining-the-vehicle-frame-transformation-matrix]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
