@@ -72,12 +72,12 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>int</code></td>
-      <td>[[execute|Core#execute-window-with-extra-parameters]](<code>const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
+      <td>[[execute|Core#execute-window-with-extra-parameters]](<code>const bool infinite_loop = true, const int width, const int height, const std::string title = "Torero",
               const bool full_screen = true, const bool maximized = false</code>)</td>
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
-      <td>[[fixed_frame|Core#Obtaining-the-vehicle-frame-transformation-matrix]]()</td>
+      <td>[[fixed_frame|Core#obtaining-the-vehicle-frame-transformation-matrix]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -85,7 +85,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const GLfloat</code></td>
-      <td>[[max_anisotropic_filtering|Core#Maximum-anisotropic-filtering]]()</td>
+      <td>[[max_anisotropic_filtering|Core#maximum-anisotropic-filtering]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -93,7 +93,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[message_handler|Core#Displaying-messages-in-GUI-and-TerminalConsole]](<code>const std::string text, const Visualizer::Message message_type</code>)</td>
+      <td>[[message_handler|Core#displaying-messages-in-gui-and-terminalconsole]](<code>const std::string text, const Visualizer::Message message_type</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -101,7 +101,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
-      <td>[[navigation_frame|Core#Obtaining-the-navigation-frame-transformation-matrix]]()</td>
+      <td>[[navigation_frame|Core#obtaining-the-navigation-frame-transformation-matrix]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -113,7 +113,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[restart_viewport|Core#Restarting-the-screen-viewport]]()</td>
+      <td>[[restart_viewport|Core#restarting-the-screen-viewport]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -121,7 +121,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[set_window_size|Core#window-size]](const int width, const int height</code>)</td>
+      <td>[[set_window_size|Core#window-size]](<code>const int width, const int height</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -129,11 +129,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[swap_buffers|Core#Changing-between-framebuffers-OpenGL]]()</td>
+      <td>[[swap_buffers|Core#changing-between-framebuffers-OpenGL]]()</td>
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
-      <td>[[vehicle_frame|Core#Obtaining-the-navigation-frame-transformation-matrix]]()</td>
+      <td>[[vehicle_frame|Core#obtaining-the-navigation-frame-transformation-matrix]]()</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -145,11 +145,11 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>bool</code></td>
-      <td>[[window_closing|Core#Checking-if-window-is-closing]]()</td>
+      <td>[[window_closing|Core#checking-if-window-is-closing]]()</td>
     </tr>
     <tr>
       <td><code>bool</code></td>
-      <td>[[window_visibility|Core#Checking-windows-visibility]]()</td>
+      <td>[[window_visibility|Core#checking-windows-visibility]]()</td>
     </tr>
   </tbody>
 </table>
@@ -367,7 +367,7 @@ void process_pending_events();
 
 ___
 
-### Checking window's visility
+### Checking window's visibility
 
 This function returns the window's visibility; `true` if is not minimized or `false` if is minimized.
 ```c++
@@ -419,7 +419,7 @@ ___
 **Width** and **height** represent the window resolution, if `full_screen` is `true` then, your screen resolution will change, to have the native resolution of your system, set **width** and **height** to *zero*, also, if **width** and **height** is equal to *zero* and `full_screen` is `false` then, **width** and **height** will change to initial values: 1500 and 800 respectively.
 ```c++
 int execute(const bool infinite_loop = true, const int width, const int height,
-            const char *title = "Torero", const bool full_screen = true,
+            const std::string title = "Torero", const bool full_screen = true,
             const bool maximized = false
 ```
  &nbsp; **Arguments**
@@ -429,7 +429,7 @@ int execute(const bool infinite_loop = true, const int width, const int height,
 | [`const bool`] | **infinite_loop** | if set to `true` it will maintain the window open until close event. |
 | [`const int`] | **width** | Window's width in pixels. |
 | [`const int`] | **height** | Window's height in pixels. |
-| [`const char*`] | **title** | The UTF-8 encoded window's title. |
+| [`const std::string`] | **title** | The UTF-8 encoded window's title. |
 | [`const bool`] | **full_screen** | if set to `true` it will make the window full screen. |
 | [`const bool`] | **maximized** | if set to `true` it will maximize the window, ignored if `full_screen = true`. |
 
@@ -465,6 +465,8 @@ void camera_set_position(const float x = -12.0f, const float y = 0.0f, const flo
 | [`const float`] | **y** | Position in meters in the Y axis. |
 | [`const float`] | **z** | Position in meters in the Z axis. |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Setting camera target position
@@ -481,6 +483,8 @@ void camera_set_target(const float x = 0.0f, const float y = 0.0f, const float z
 | [`const float`] | **y** | Position in meters in the Y axis. |
 | [`const float`] | **z** | Position in meters in the Z axis. |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Setting camera upwards direction
@@ -497,9 +501,11 @@ void camera_set_up(const float x = 0.0f, const float y = 0.0f, const float z = 1
 | [`const float`] | **y** | Position in meters in the Y axis, must be normalized. |
 | [`const float`] | **z** | Position in meters in the Z axis, must be normalized. |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
-### Rotate camera
+### Rotating the camera
 
 Multiplies the Camera position by a rotation matrix using euler angles (the center is the camera target's position), the angles are in **RADIANS**.
 ```c++
@@ -513,9 +519,11 @@ void camera_rotate(const float pitch = 0.0f, const float yaw = 0.0f, const float
 | [`const float`] | **yaw** | Yaw angle in radians. |
 | [`const float`] | **roll** | Roll angle in radians. |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
-### Translate camera
+### Translating the camera
 
 Multiplies the Camera position by a translation matrix (the center is the camera target's position).
 ```c++
@@ -529,9 +537,11 @@ void camera_translate(const float x = 0.0f, const float y = 0.0f, const float z 
 | [`const float`] | **y** | Distance in Y axis to translate. |
 | [`const float`] | **z** | Distance in Z axis to translate. |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
-### Setting camera zoom
+### Setting camera's zoom
 
 This changes the scenary zoom, maximum = 0.05 : minimum = 15. The smaller the zoom factor is, the closer to the target the camera position becomes.
 ```c++
@@ -543,6 +553,8 @@ void camera_set_zoom(const float zoom = 1.0f);
 | --- | --- | --- |
 | [`const float`] | **zoom** | Zoom factor, if `zoom = 0.05` then, the camera position **vector** is multiplied for 0.05 |
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Change view to top view
@@ -552,6 +564,8 @@ Changes the view to **Top view**.
 void camera_top_view();
 ```
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Change view to isometric view
@@ -561,6 +575,8 @@ Changes the view to **Isometric view**.
 void camera_isometric_view();
 ```
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Obtaining the view transformation matrix
@@ -570,6 +586,11 @@ Returns the **view** transformation matrix, this matrix is calculated using **lo
 const Algebraica::mat4f &camera_matrix_view();
 ```
 
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 transformation matrix of the camera.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Obtaining the perspective transformation matrix
@@ -579,6 +600,11 @@ Returns the **perspective** transformation matrix, this matrix is calculated usi
 const Algebraica::mat4f &camera_matrix_perspective();
 ```
 
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 view projection matrix (perspective view).
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
 ### Obtaining the multiplied matrix between perspective and view matrices
@@ -588,7 +614,12 @@ Returns the multiplied matrix between **perspective and view** transformation ma
 const Algebraica::mat4f &camera_matrix_perspective_view();
 ```
 
-___
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+ ___
 
 ### Obtaining the non-translated multiplied matrix between perspective and view matrices
 
@@ -596,6 +627,26 @@ Returns the **non-translated** multiplied matrix between **perspective and view*
 ```c++
 const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
+
+&nbsp; **Returns**
+&nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
+
+&nbsp; **Errors**<br />
+&nbsp; &nbsp; This will return error if the window was not created properly.
+___
+
+### Obtaining the camera position
+
+This function returns a 3D vector with the camera position in X, Y and Z.
+```c++
+const Algebraica::vec3f &camera_position();
+```
+
+ &nbsp; **Returns**
+ &nbsp; &nbsp; [`const Algebraica::vec3f&`] | 3D vector width camera position.
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 <br/>
 
 ## Public signals
@@ -604,14 +655,36 @@ const Algebraica::mat4f &camera_matrix_static_perspective_view();
 
 This signal is triggered every time the camera is modified, for example: rotation, translation, zoom, etc. You can obtain the address to this signal by using the following function, to manage such connection is recommended to use `boost::signals2::connection` to connect or disconnect it from your own functions.
 ```c++
-boost::signals2::signal<void ()> *updated_camera_signal();
+boost::signals2::signal<void ()> *signal_updated_camera();
 ```
 
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
 ___
 
-### Signal triggered when the OpenGL screen is redrawn
+### Signal triggered when the OpenGL's screen is redrawn
 
 This signal is triggered every time the OpenGL screen is redrawn; every time you see a change in the window's screen this signal will be triggered. You can obtain the address to this signal by using the following function, to manage such connection is recommended to use `boost::signals2::connection` to connect or disconnect it from your own functions.
 ```c++
-boost::signals2::signal<void ()> *updated_screen_signal();
+boost::signals2::signal<void ()> *signal_updated_screen();
 ```
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
+___
+
+### Sincronizing your code with custom signals
+
+This functions returns a signal using the **enumerator** `Visualizer::Order`, use it to connect it to your own functions. This signal is triggered when the *class manager* with name equal to this **enumerator** is drawn in screen.
+```c++
+boost::signals2::signal<void ()> *signal_updated_camera();
+```
+
+&nbsp; **Arguments**
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [`enum Visualizer::Order`] | **object** | *Class manager* name. |
+
+ &nbsp; **Errors**<br />
+ &nbsp; &nbsp; This will return error if the window was not created properly.
