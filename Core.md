@@ -375,7 +375,7 @@ void window_visibility();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`bool`] | `true` if is not minimized or `false` if is minimized.
+ &nbsp; &nbsp; [`bool`] &nbsp; &middot; &nbsp; `true` if is not minimized or `false` if is minimized.
 
 
 **Errors**<br />
@@ -391,7 +391,7 @@ void window_closing();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`bool`] | Returns `true` if is closed/closing or `false` if is open.
+ &nbsp; &nbsp; [`bool`] &nbsp; &middot; &nbsp; Returns `true` if is closed/closing or `false` if is open.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -444,7 +444,7 @@ This functions return the maximum anisotropic filtering than your computer could
 int max_anisotropic_filtering();
 ```
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const bool`] | Returns the maximum anisotropic filtering value or 8.0f if is bigger.
+ &nbsp; &nbsp; [`const bool`] &nbsp; &middot; &nbsp; Returns the maximum anisotropic filtering value or 8.0f if is bigger.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -587,7 +587,7 @@ const Algebraica::mat4f &camera_matrix_view();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 transformation matrix of the camera.
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] &nbsp; &middot; &nbsp; Returns the 4x4 transformation matrix of the camera.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -601,7 +601,7 @@ const Algebraica::mat4f &camera_matrix_perspective();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 view projection matrix (perspective view).
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] &nbsp; &middot; &nbsp; Returns the 4x4 view projection matrix (perspective view).
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -615,7 +615,7 @@ const Algebraica::mat4f &camera_matrix_perspective_view();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication.
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] &nbsp; &middot; &nbsp; Returns the resulting 4x4 matrix of the projection and camera matrices multiplication.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -629,7 +629,7 @@ const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
+ &nbsp; &nbsp; [`const Algebraica::mat4f&`] &nbsp; &middot; &nbsp; Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -643,7 +643,7 @@ const Algebraica::vec3f &camera_position();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::vec3f&`] | 3D vector width camera position.
+ &nbsp; &nbsp; [`const Algebraica::vec3f&`] &nbsp; &middot; &nbsp; 3D vector width camera position.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -659,7 +659,7 @@ const Algebraica::mat4f *fixed_frame();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] &nbsp; &middot; &nbsp; Address to the **vehicle frame** transformation matrix.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -673,7 +673,7 @@ const Algebraica::mat4f *vehicle_frame();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] &nbsp; &middot; &nbsp; Address to the **vehicle frame** transformation matrix.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
@@ -687,7 +687,7 @@ const Algebraica::mat4f *navigation_frame();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **navigation frame** transformation matrix.
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] &nbsp; &middot; &nbsp; Address to the **navigation frame** transformation matrix.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
