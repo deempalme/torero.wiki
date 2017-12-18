@@ -36,27 +36,27 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>const Algebraica::vec3f&</code></td>
-      <td>[[camera_position|Core#obtaining-camera-position]](const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f)</td>
+      <td>[[camera_position|Core#obtaining-camera-position]](<code>const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_rotate|Core#rotating-the-camera]](const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f)</td>
+      <td>[[camera_rotate|Core#rotating-the-camera]](<code>const float pitch = 0.0f, const float yaw = 0.0f, const float roll = 0.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_set_position|Core#setting-camera-position]](const float x = -12.0f, const float y = 0.0f, const float z = 5.0f)</td>
+      <td>[[camera_set_position|Core#setting-camera-position]](<code>const float x = -12.0f, const float y = 0.0f, const float z = 5.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_set_target|Core#setting-camera-target-position]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
+      <td>[[camera_set_target|Core#setting-camera-target-position]](<code>const float x = 0.0f, const float y = 0.0f, const float z = 0.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_set_up|Core#setting-camera-upwards-direction]](const float x = 0.0f, const float y = 0.0f, const float z = 1.0f)</td>
+      <td>[[camera_set_up|Core#setting-camera-upwards-direction]](<code>const float x = 0.0f, const float y = 0.0f, const float z = 1.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_set_zoom|Core#setting-camera-zoom]](const float zoom = 1.0f)</td>
+      <td>[[camera_set_zoom|Core#setting-camera-zoom]](<code>const float zoom = 1.0f</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -64,16 +64,16 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[camera_translate|Core#translating-the-camera]](const float x = 0.0f, const float y = 0.0f, const float z = 0.0f)</td>
+      <td>[[camera_translate|Core#translating-the-camera]](<code>const float x = 0.0f, const float y = 0.0f, const float z = 0.0f</code>)</td>
     </tr>
     <tr>
       <td><code>int</code></td>
-      <td>[[execute|Core#execute-window]](const bool infinite_loop = true)</td>
+      <td>[[execute|Core#execute-window]](<code>const bool infinite_loop = true</code>)</td>
     </tr>
     <tr>
       <td><code>int</code></td>
-      <td>[[execute|Core#execute-window-with-extra-parameters]](const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
-              const bool full_screen = true, const bool maximized = false)</td>
+      <td>[[execute|Core#execute-window-with-extra-parameters]](<code>const bool infinite_loop = true, const int width, const int height, const char *title = "Torero",
+              const bool full_screen = true, const bool maximized = false</code>)</td>
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
@@ -81,7 +81,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[full_screen|Core#full-screen-window]](const bool make_full = true)</td>
+      <td>[[full_screen|Core#full-screen-window]](<code>const bool make_full = true</code>)</td>
     </tr>
     <tr>
       <td><code>const GLfloat</code></td>
@@ -89,15 +89,15 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[maximize_window|Core#maximize-window]](const bool maximized = true)</td>
+      <td>[[maximize_window|Core#maximize-window]](<code>const bool maximized = true</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[message_handler|Core#Displaying-messages-in-GUI-and-TerminalConsole]](const std::string text, const Visualizer::Message message_type)</td>
+      <td>[[message_handler|Core#Displaying-messages-in-GUI-and-TerminalConsole]](<code>const std::string text, const Visualizer::Message message_type</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[minimize_window|Core#minimize-window]](const bool minimized = true)</td>
+      <td>[[minimize_window|Core#minimize-window]](<code>const bool minimized = true</code>)</td>
     </tr>
     <tr>
       <td><code>const Algebraica::mat4f*</code></td>
@@ -117,15 +117,15 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[set_window_position|Core#window-position]](const int x, const int y)</td>
+      <td>[[set_window_position|Core#window-position]](<code>const int x, const int y</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[set_window_size|Core#window-size]](const int width, const int height)</td>
+      <td>[[set_window_size|Core#window-size]](const int width, const int height</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[set_window_title|Core#window-title]](const std::string title)</td>
+      <td>[[set_window_title|Core#window-title]](<code>const std::string title</code>)</td>
     </tr>
     <tr>
       <td><code>void</code></td>
@@ -141,7 +141,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>void</code></td>
-      <td>[[wait_for_events|Core#wait-for-events]](const double timeout)</td>
+      <td>[[wait_for_events|Core#wait-for-events]](<code>const double timeout</code>)</td>
     </tr>
     <tr>
       <td><code>bool</code></td>
@@ -172,7 +172,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[syncronize|Core#signal-triggered-when-opengls-screen-is-redrawn]](Visualizer::Order object)</td>
+      <td>[[syncronize|Core#signal-triggered-when-opengls-screen-is-redrawn]](<code>Visualizer::Order object</code>)</td>
     </tr>
   </tbody>
 </table>
