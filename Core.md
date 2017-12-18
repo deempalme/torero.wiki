@@ -374,7 +374,7 @@ This function returns the window's visibility; `true` if is not minimized or `fa
 void window_visibility();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`bool`] | `true` if is not minimized or `false` if is minimized.
 
 
@@ -390,7 +390,7 @@ This function returns if the window is closing (which may not close the program 
 void window_closing();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`bool`] | Returns `true` if is closed/closing or `false` if is open.
 
  &nbsp; **Errors**<br />
@@ -443,7 +443,7 @@ This functions return the maximum anisotropic filtering than your computer could
 ```c++
 int max_anisotropic_filtering();
 ```
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const bool`] | Returns the maximum anisotropic filtering value or 8.0f if is bigger.
 
  &nbsp; **Errors**<br />
@@ -586,7 +586,7 @@ Returns the **view** transformation matrix, this matrix is calculated using **lo
 const Algebraica::mat4f &camera_matrix_view();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 transformation matrix of the camera.
 
  &nbsp; **Errors**<br />
@@ -600,7 +600,7 @@ Returns the **perspective** transformation matrix, this matrix is calculated usi
 const Algebraica::mat4f &camera_matrix_perspective();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the 4x4 view projection matrix (perspective view).
 
  &nbsp; **Errors**<br />
@@ -614,7 +614,7 @@ Returns the multiplied matrix between **perspective and view** transformation ma
 const Algebraica::mat4f &camera_matrix_perspective_view();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication.
 
  &nbsp; **Errors**<br />
@@ -628,7 +628,7 @@ Returns the **non-translated** multiplied matrix between **perspective and view*
 const Algebraica::mat4f &camera_matrix_static_perspective_view();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f&`] | Returns the resulting 4x4 matrix of the projection and camera matrices multiplication WITHOUT translation (only rotation).
 
  &nbsp; **Errors**<br />
@@ -642,7 +642,7 @@ This function returns a 3D vector with the camera position in X, Y and Z.
 const Algebraica::vec3f &camera_position();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::vec3f&`] | 3D vector width camera position.
 
  &nbsp; **Errors**<br />
@@ -658,7 +658,7 @@ This function returns the *address* to the **fixed frame** transformation matrix
 const Algebraica::mat4f *fixed_frame();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
 
  &nbsp; **Errors**<br />
@@ -672,7 +672,7 @@ This function returns the *address* to the **vehicle frame** transformation matr
 const Algebraica::mat4f *vehicle_frame();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **vehicle frame** transformation matrix.
 
  &nbsp; **Errors**<br />
@@ -686,7 +686,7 @@ This function returns the *address* to the **navigation frame** transformation m
 const Algebraica::mat4f *navigation_frame();
 ```
 
- &nbsp; **Returns**
+ &nbsp; **Returns**<br/>
  &nbsp; &nbsp; [`const Algebraica::mat4f *const`] | Address to the **navigation frame** transformation matrix.
 
  &nbsp; **Errors**<br />
