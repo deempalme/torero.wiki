@@ -11,6 +11,6 @@ There are guides for each section of the API:
   * [[Core|Core]] – Main window handler, controls the program's screen where everything is displayed.
   * [[Point Cloud Manager|Point-Cloud-Manager]] – Handles **point clouds**, it could accept different data structure inputs compatible with ROS, PCL and onwer defined data structure.
   * [[Object Manager|Object-Manager]] – Handles objects suchlike **boxes**, **cylinders**, **squares** and **circles**.
-  * [[Trajectory Manager|Trajectory-Manager]] – Handles trajectories, paths or lines.
-  * [[Ground Manager|Ground-Manager]] – Handles the ground (2D or 3D).
+  * [[Trajectory Manager|Trajectory-Manager]] – Handles **trajectories**, **paths** or **lines**.
+  * [[Ground Manager|Ground-Manager]] – Handles the **ground** (*2D* or *3D*).
   * [[3D Models Manager|3D-Models-Manager]] – Handles **three-dimensional models** created with design software, suchlike, *blender*, *SolidWorks*, etc.
