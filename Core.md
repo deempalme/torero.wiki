@@ -172,7 +172,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
     </tr>
     <tr>
       <td><code>boost::signals2::signal<void ()>*</code></td>
-      <td>[[syncronize|Core#signal-triggered-when-the-opengls-screen-is-redrawn]](<code>Visualizer::Order object</code>)</td>
+      <td>[[syncronize|Core#sincronizing-your-code-with-custom-signals]](<code>Visualizer::Order object</code>)</td>
     </tr>
   </tbody>
 </table>
