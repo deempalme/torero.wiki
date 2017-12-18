@@ -659,7 +659,7 @@ const Algebraica::mat4f *fixed_frame();
 ```
 
  &nbsp; **Returns**<br/>
- &nbsp; &nbsp; [`const Algebraica::mat4f *const`] &nbsp; | &nbsp; Address to the **vehicle frame** transformation matrix.
+ &nbsp; &nbsp; [`const Algebraica::mat4f *const`] &nbsp; | &nbsp; Address to the **fixed frame** transformation matrix.
 
  &nbsp; **Errors**<br />
  &nbsp; &nbsp; This will return error if the window was not created properly.
