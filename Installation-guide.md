@@ -9,8 +9,10 @@ sudo apt-get install libboost-all-dev
 sudo apt-get install aptitude
 aptitude search boost
 ```
+<br/>
 
 ___
+<br/>
 
 ### Installing Eigen
 
@@ -44,37 +46,76 @@ It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeL
 #### Downloading and installation of Eigen
 
 1. Download eigen from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
-2. Unzip the file
-3. Open that folder and create inside a folder called "build"
-   - Ubuntu terminal:
-     ```
-     cd <eigen_folder>
-     mkdir buiild
-     ```
+2. Decompress the file
+3. Open that folder and create inside a folder called "build" using **Ubuntu terminal**:
+   ```
+   cd <eigen_folder>
+   mkdir build
+   ```
 4. Open the "build" folder
-   - Ubuntu terminal:
-     ```
-     cd build
-     ```
+   ```
+   cd build
+   ```
 5. Execute cmake and compile
-   - Ubuntu terminal:
-     ```
-     cmake ..
-     make
-     ```
+   ```
+   cmake ..
+   make
+   ```
 6. Install
-   - Ubuntu terminal:
-     ```
-     sudo make install
-     ```
+   ```
+   sudo make install
+   ```
 7. Clean unused files
-   - Ubuntu terminal:
-     ```
-     make clean
-     ```
-8. You can delete the unzipped folder
+   ```
+   make clean
+   ```
+8. You can delete the decompressed folder
+<br/>
 
 ___
+<br/>
+
+### Installing GLFW
+
+GLFW is an Open Source, multi-platform library for OpenGL. It allow us to create **windows** and is the most important library in this project.
+
+#### Downloading and installation of GLFW
+
+1. Download GLFW's *source package* from [http://www.glfw.org/download.html](http://www.glfw.org/download.html)
+2. Decompress the file contents
+3. Open the main folder that should be called **glfw-\*** and create inside a folder called "build" using **Ubuntu terminal**:
+   ```
+   cd <glfw_main_folder>
+   mkdir build
+   ```
+4. Open the "build" folder
+   ```
+   cd build
+   ```
+5. Execute **cmake** and compile
+   ```
+   cmake ..
+   make
+   ```
+6. Install
+   ```
+   sudo make install
+   ```
+7. Clean unused files
+   ```
+   make clean
+   ```
+
+8. Don't forget to update the links and cache to the Ubuntu's libraries
+   ```
+   sudo ldconfig
+   ```
+
+9. You can delete the decompressed folder
+<br/>
+
+___
+<br/>
 
 ### Installing OpenGL
 
@@ -102,6 +143,7 @@ ___
   3. Choose the newest available version
   4. Click in the button __Apply changes__
   5. Restart the computer
+<br/>
 
 ___
 <br/>
