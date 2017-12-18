@@ -1,12 +1,12 @@
-## 3.1 Description
+## Description
 The section called **core** is "a must to have" if you want to use any of the other sections. It creates a GUI window and handles all events suchlike, mouse, keyboard and touch. Inside this class you will find a `Camera` object which you can handle and perform movements in the screen.
 
-| Header | `#include "includes/console.h"` |
+| Type | Code |
 | --- | --- |
-| cmake | includes/console.h<br/> includes/definitions.h <br/> includes/types.h <br/> src/console.h |
+| Header | `#include "core.h"` |
 
 
-### 3.1.1 List of all public members
+### List of all public members
 
 <table>
   <tbody>
@@ -118,7 +118,7 @@ The section called **core** is "a must to have" if you want to use any of the ot
   </tbody>
 </table>
 
-### 3.1.2 List of all public signals
+### List of all public signals
 
 <table>
   <tbody>
@@ -138,9 +138,9 @@ The section called **core** is "a must to have" if you want to use any of the ot
 </table>
 <br/>
 
-## 3.2 Window management
+## Window management
 
-### 3.2.1 Window title
+### Window title
 
 To change the window title (which appears at the bar in the top side of the window) use:
 ```c++
