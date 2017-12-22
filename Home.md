@@ -1,6 +1,6 @@
 ## Introduction
 
-**Torero** is a multi-platform graphical visualizer based in OpenGL, GLSL and GLFW. It was developed performance-wise and it should achieve maximum performance peak if a multi-core processor and Graphics Card are available in your system. This current version only supports configuration through code.
+**Torero** is a multi-platform graphical visualizer based on OpenGL, GLSL and GLFW. It was developed performance-wise and it should achieve maximum performance peak if a multi-core processor and Graphics Card are available in your system. This current version only supports configuration through code.
 
 You should read the [[installation guide|Installation guide]] to setup all the necessary libraries and get your Visualizer ready to run.
 
