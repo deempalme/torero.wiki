@@ -14,67 +14,6 @@ aptitude search boost
 ___
 <br/>
 
-### Installing Eigen
-
-It is necessary to install Eigen 3 version 3.3.4 or change the version at CMakeLists.txt in the main folder of "Torero":
-
-#### Changing the Eigen version
-
-1. Open the file CMakeLists.txt located in the "Torero" main folder
-2. Go to the line
-   ```CMake
-   find_package(Eigen3 3.3.4 COMPONENTS Core Geometry REQUIRED)
-   ```
-3. Change the version of Eigen, example:
-   ```CMake
-   find_package(Eigen2 2.1.1 COMPONENTS Core Geometry REQUIRED)
-   ```
-4. Don't forget to change also the lines (if necessary):
-   ```CMake
-   include_directories(${EIGEN3_INCLUDE_DIR})
-
-   ...
-
-   Eigen3::Eigen
-   ```
-5. Change all the Eigen3 `#includes` inside the project (if is necessary)
-   ```C++
-   #include "Eigen/Core"
-   #include "Eigen/Geometry"
-   ```
-
-#### Downloading and installation of Eigen
-
-1. Download eigen from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
-2. Decompress the file
-3. Open that folder and create inside a folder called "build" using **Ubuntu terminal**:
-   ```
-   cd <eigen_folder>
-   mkdir build
-   ```
-4. Open the "build" folder
-   ```
-   cd build
-   ```
-5. Execute cmake and compile
-   ```
-   cmake ..
-   make
-   ```
-6. Install
-   ```
-   sudo make install
-   ```
-7. Clean unused files
-   ```
-   make clean
-   ```
-8. You can delete the decompressed folder
-<br/>
-
-___
-<br/>
-
 ### Installing GLFW
 
 GLFW is an Open Source, multi-platform library for OpenGL. It allow us to create **windows** and is the most important library in this project.
