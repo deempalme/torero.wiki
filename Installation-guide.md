@@ -14,27 +14,27 @@ aptitude search boost
 ___
 <br/>
 
-### Installing GLFW
+### Installing SDL2
 
 GLFW is an Open Source, multi-platform library for OpenGL. It allow us to create **windows** and is the most important library in this project.
 
-#### Downloading and installation of GLFW
+#### Downloading and installation of SDL2
 
-1. Download GLFW's *source package* from [http://www.glfw.org/download.html](http://www.glfw.org/download.html)
+1. Download GLFW's *source package* from [https://www.libsdl.org/download-2.0.php](https://www.libsdl.org/download-2.0.php)
 2. Decompress the file contents
-3. Open the main folder that should be called **glfw-\*** and create inside a folder called "build" using **Ubuntu terminal**:
+3. Open the main folder that should be called **SDL2-\*** and create inside a folder called "build" using **Ubuntu terminal**:
    ```
-   cd <glfw_main_folder>
+   cd <sdl_main_folder>
    mkdir build
    ```
 4. Open the "build" folder
    ```
    cd build
    ```
-5. Execute **cmake** and compile
+5. Execute **configure** and compile (`-j 8` _is for compilation using multiple CPU cores, make sure you choose a number no bigger than your CPU's number of threads_)
    ```
-   cmake ..
-   make
+   ../configure
+   make -j 8
    ```
 6. Install
    ```
@@ -44,12 +44,10 @@ GLFW is an Open Source, multi-platform library for OpenGL. It allow us to create
    ```
    make clean
    ```
-
 8. Don't forget to update the links and cache to the Ubuntu's libraries
    ```
    sudo ldconfig
    ```
-
 9. You can delete the decompressed folder
 <br/>
 
